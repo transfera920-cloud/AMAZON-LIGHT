@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import {SummaryField} from './components/UpgradeSections';
 import React, { useState, useEffect } from 'react';
 import {
   Clock,
@@ -1711,7 +1712,7 @@ export default function App() {
         </article>
       </main>
 
-      {/* Official Association Footer */}
+      <SummaryField />{/* Official Association Footer */}
       <footer className="border-t border-border/60 bg-card/40 print-plain">
         <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-border/40">
