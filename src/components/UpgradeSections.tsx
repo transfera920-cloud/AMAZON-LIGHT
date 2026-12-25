@@ -1,1 +1,25 @@
-export function SummaryField(){return(<section className="max-w-4xl mx-auto px-4 py-6"><h2>領隊現場</h2><p>不為了搶時間刻意提早起登，盡量不摸早黑，不犧牲睡眠。摸早黑不一定比摸晚黑安全，優先避免兩者，調整行程或提早紮營。睡眠不足不只看時數，看精神、反應、步態與協調。夜間行進指定前導壓隊、通訊、清點，岔路確認全員。頭燈備獨立備援，電池低溫保護，不信理想續航。</p><h2>常見問題</h2><details className="border-b border-border py-2"><summary className="cursor-pointer">登山一定要凌晨起登嗎？</summary><p className="mt-2">不一定，依路線、地形、日照與隊伍能力決定，不犧牲睡眠。</p></details><details className="border-b border-border py-2"><summary className="cursor-pointer">摸早黑與摸晚黑哪個危險？</summary><p className="mt-2">各有風險，優先避免兩者，複雜地形白天通過。</p></details><details className="border-b border-border py-2"><summary className="cursor-pointer">只睡四小時可以出發嗎？</summary><p className="mt-2">看精神反應步態，恍神遲鈍就延後或重新評估。</p></details><details className="border-b border-border py-2"><summary className="cursor-pointer">為什麼夜間容易迷路？</summary><p className="mt-2">視線受限、地形辨識困難，岔路必須停等確認。</p></details><details className="border-b border-border py-2"><summary className="cursor-pointer">頭燈可以取代白天視野嗎？</summary><p className="mt-2">不能，照明範圍與辨識都有限，備獨立備援。</p></details><details className="border-b border-border py-2"><summary className="cursor-pointer">最晚幾點折返？</summary><p className="mt-2">出發前設定折返時間，不因接近目標延誤撤退。</p></details><h2>延伸閱讀</h2><p><a href="/intro">登山入門教學</a>、<a href="/chapter43/">行程規劃</a>、<a href="/chapter26/">迷路處置</a></p></section>)}
+import faqs from '../data/faqs.json';
+
+export function SummaryField() {
+  return (
+    <section className="max-w-4xl mx-auto px-4 py-6">
+      <h2>速覽：登山摸黑、夜間登山與攻頂出發時間</h2>
+      <p><strong>登山摸黑要注意什麼：</strong>先分清楚是摸早黑還是摸晚黑，複雜地形盡量白天通過；摸黑時縮短隊距、岔路停等確認全員，頭燈備獨立備援、電池低溫保護。</p>
+      <p><strong>夜間登山安全嗎：</strong>夜間登山不是絕對不能走，但視線受限、地形與冰面辨識困難，迷路與踩點錯誤的風險上升；能白天通過就不要留到夜間，必須夜間行進時要保留撤退與等待的餘裕。</p>
+      <p><strong>登山頭燈怎麼選：</strong>先看實際續航，不要只看最高亮度，也不要相信理想續航；續航要能支應預估摸黑時間加延誤，備獨立備援，電池低溫保護、貼身保暖，並確認戴手套可操作開關、切換模式與更換電池。</p>
+      <p><strong>攻頂幾點出發：</strong>沒有固定時間，不要寫死凌晨幾點。依路線距離與爬升、地形難度、日出日落與日照長度、隊伍速度與睡眠狀況反推，並在出發前設定折返時間；到折返時間就折返，不因接近山頂延誤撤退。</p>
+      <p><strong>日落前下山：</strong>行程要以日落前下山或抵達安全宿點反推，預留延誤餘裕；日落前下山來不及怎麼辦，先不要加速趕路冒險，提早啟用頭燈、縮短隊距、岔路停等確認，複雜地形不要硬闖，必要時停等、迫降或聯絡留守人與救援。</p>
+      <h2>領隊現場</h2>
+      <p>不為了搶時間刻意提早起登，盡量不摸早黑，不犧牲睡眠。摸早黑不一定比摸晚黑安全，優先避免兩者，調整行程或提早紮營。睡眠不足不只看時數，看精神、反應、步態與協調。夜間行進縮短隊距、岔路停等確認全員。頭燈備獨立備援，電池低溫保護，不信理想續航。攻頂出發時間依路線、日照與隊伍反推，設定折返時間，不寫死固定時間。</p>
+      <h2>常見問題</h2>
+      {faqs.map((faq) => (
+        <details key={faq.question} className="border-b border-border py-2">
+          <summary className="cursor-pointer">{faq.question}</summary>
+          <p className="mt-2">{faq.answer}</p>
+        </details>
+      ))}
+      <h2>延伸閱讀</h2>
+      <p><a href="/intro">登山入門教學</a>、<a href="/chapter43/">行程規劃</a>、<a href="/chapter26/">迷路處置</a></p>
+    </section>
+  );
+}

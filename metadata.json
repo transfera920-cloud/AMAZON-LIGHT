@@ -1,6 +1,8 @@
 {
-  "name": "登山時間與光線風險管理教案｜亞馬遜國家山岳協會",
-  "description": "登山時間與光線風險管理教案，從曙暮光、摸早黑、摸晚黑、頭燈與照明風險，到領隊時間決策，並涵蓋冬季冰雪、低溫對人體與裝備的影響，建立高山行程中的時間與光線管理觀念。",
+  "name": "登山時間與光線風險管理教案｜登山摸黑、夜間登山、登山頭燈怎麼選、攻頂幾點出發、日落前下山｜亞馬遜國家山岳協會",
+  "description": "登山時間與光線風險管理教案：登山摸黑與夜間登山要注意什麼、登山頭燈怎麼選、攻頂幾點出發、日落前下山來不及怎麼辦。領隊現場不刻意提早起登、盡量不摸早黑、不犧牲睡眠，依路線、日照與隊伍反推時間並設定折返時間。",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
